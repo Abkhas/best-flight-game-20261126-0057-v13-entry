@@ -1,0 +1,46 @@
+{
+  "webgl2-available": {
+    "pass": true,
+    "detail": "true"
+  },
+  "01-cover.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "01-cover.jpg-size": {
+    "pass": true,
+    "detail": "95952 B"
+  },
+  "02-cockpit.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "02-cockpit.jpg-size": {
+    "pass": true,
+    "detail": "63012 B"
+  },
+  "03-board.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "03-board.jpg-size": {
+    "pass": true,
+    "detail": "81044 B"
+  },
+  "04-title.jpg-ready": {
+    "pass": true,
+    "detail": ""
+  },
+  "04-title.jpg-size": {
+    "pass": true,
+    "detail": "50932 B"
+  },
+  "record-flown": {
+    "pass": true,
+    "detail": "drops=1 patient=1 delivered=1 grade=A 92 fpm=-146 zone=43 climb=420fpm/78%"
+  },
+  "record-scores-consistent": {
+    "pass": true,
+    "detail": "score=2892 (expect 2892) coverFuel=28.680914289168452% coverT=305.0000000000513s coverAltFt=426"
+  }
+}
